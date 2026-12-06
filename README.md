@@ -1,5 +1,13 @@
 # Consult
 
+> **Archived.** I built Consult before tools like T3 Code and Rex made it easy
+> to run several agents side by side. Since then, I've found that each
+> agent's own CLI in headless mode (`codex exec`, `claude -p`, `agy -p`,
+> `opencode run`), working together, does this job better than a separate
+> protocol and sandbox layer. If you use [Rex](https://www.superlogical.com/rex),
+> use [rex-ask-agent](https://github.com/aubwang/rex-ask-agent) instead. The
+> npm package stays published but won't get updates.
+
 [![npm](https://img.shields.io/npm/v/%40aubwang%2Fconsult?color=cb3837&logo=npm)](https://www.npmjs.com/package/@aubwang/consult)
 [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 
